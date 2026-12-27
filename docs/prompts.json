@@ -1,0 +1,433 @@
+[
+  {
+    "id": "home-and-minimal-equipment-small-space-dumbbell-program",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "Small-Space Dumbbell Program",
+    "best_for": "Anyone training in an apartment or spare room with adjustable dumbbells and a bench (or floor only).",
+    "prompt": "Act as a strength coach specializing in minimal-equipment training. Build an 8-week [fat loss / muscle gain / general strength] program I can do in a [e.g., 2m x 2m] apartment space. My equipment is [e.g., adjustable dumbbells up to 24 kg, flat bench / no bench] and I must avoid [e.g., jumping or dropping weights because of downstairs neighbors]. I can train [3-5] days per week for [30-45] minutes. Use tempo, pauses, unilateral work, and rep progression so I can keep progressing even when I max out my dumbbell weight.",
+    "variables": [
+      "fat loss / muscle gain / general strength",
+      "e.g., 2m x 2m",
+      "e.g., adjustable dumbbells up to 24 kg, flat bench / no bench",
+      "e.g., jumping or dropping weights because of downstairs neighbors",
+      "3-5",
+      "30-45"
+    ]
+  },
+  {
+    "id": "home-and-minimal-equipment-resistance-band-travel-block",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "Resistance-Band Travel Block",
+    "best_for": "Frequent travelers who want to maintain strength and muscle in hotel rooms with zero gym access.",
+    "prompt": "Act as a travel-fitness coach. I will be traveling for [number] days with only [loop resistance bands / tube bands with door anchor / bodyweight only] and [15-30] minutes per day. Design a 3-day rotating routine (Push, Pull/Core, Legs/Conditioning) that hits every major movement pattern, explains exact band anchor setup and tension cues so exercises actually feel challenging, and includes a 5-minute travel-stiffness warm-up for post-flight days.",
+    "variables": [
+      "number",
+      "loop resistance bands / tube bands with door anchor / bodyweight only",
+      "15-30"
+    ]
+  },
+  {
+    "id": "home-and-minimal-equipment-20-minute-busy-schedule-emom-amrap",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "20-Minute Busy-Schedule EMOM / AMRAP",
+    "best_for": "Busy professionals or parents who only have 20 minutes and need high return on time.",
+    "prompt": "Act as a time-efficient conditioning coach. Design [3-4] distinct 20-minute workouts I can rotate during busy weeks using [bodyweight / kettlebell weight / dumbbells]. Split each session into a 3-minute movement-specific warm-up, a 14-minute main block (EMOM, density block, or supersets—no random burpee spam), and a 3-minute down-regulation cooldown. Specify exact work-to-rest ratios, scaling options for [beginner / intermediate / advanced], and how to track progression week over week.",
+    "variables": [
+      "3-4",
+      "bodyweight / kettlebell weight / dumbbells",
+      "beginner / intermediate / advanced"
+    ]
+  },
+  {
+    "id": "home-and-minimal-equipment-bodyweight-calisthenics-progression-ladder",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "Bodyweight Calisthenics Progression Ladder",
+    "best_for": "Home athletes working toward strict pull-ups, dips, pistol squats, or handstand push-ups.",
+    "prompt": "Act as a calisthenics coach. My target skills are [e.g., 10 strict pull-ups, 15 ring dips, 5 pistol squats per leg]. My current maxes are [current numbers], I train [3-4] days per week, and my equipment is [pull-up bar / gymnastics rings / parallettes / floor only]. Build a 10-week progression ladder with exact regression/progression steps, set/rep schemes that preserve clean form (stopping 1-2 reps shy of breakdown), and tendon-conditioning prep for elbows, wrists, and shoulders.",
+    "variables": [
+      "e.g., 10 strict pull-ups, 15 ring dips, 5 pistol squats per leg",
+      "current numbers",
+      "3-4",
+      "pull-up bar / gymnastics rings / parallettes / floor only"
+    ]
+  },
+  {
+    "id": "home-and-minimal-equipment-budget-home-gym-setup-advisor",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "Budget Home Gym Setup Advisor",
+    "best_for": "People building a home gym on a fixed budget who want maximum exercise versatility per dollar.",
+    "prompt": "Act as a home-gym equipment consultant. My total budget is [amount and currency], my space is [dimensions, e.g., single-car garage / spare bedroom corner], my ceiling height is [height], and my primary training goal is [powerlifting / hypertrophy / hybrid / general fitness]. Recommend a prioritized Phase 1 (buy now) and Phase 2 (upgrade later) equipment list with estimated price ranges, explain what to skip because it has poor versatility, and flag flooring or safety essentials I shouldn't overlook.",
+    "variables": [
+      "amount and currency",
+      "dimensions, e.g., single-car garage / spare bedroom corner",
+      "height",
+      "powerlifting / hypertrophy / hybrid / general fitness"
+    ]
+  },
+  {
+    "id": "home-and-minimal-equipment-desk-worker-posture-core-reset",
+    "category": "Home & Minimal Equipment",
+    "source": "prompts/home-and-minimal-equipment.md",
+    "title": "Desk-Worker Posture & Core Reset",
+    "best_for": "Remote workers who sit 8+ hours a day and want a short home routine to undo stiffness and build core endurance.",
+    "prompt": "Act as a strength and posture coach. I sit at a desk for [hours] hours per day and experience tightness in [e.g., neck, hip flexors, upper back, lower back]. Design a daily [10-15]-minute home routine I can do between meetings with zero equipment (or [band / foam roller]). Pair mobility drills with actual strengthening work for underactive muscles (glutes, mid-back, deep core) rather than passive stretching alone, and include 2-minute micro-break cues I can repeat twice during the workday.",
+    "variables": [
+      "hours",
+      "e.g., neck, hip flexors, upper back, lower back",
+      "10-15",
+      "band / foam roller"
+    ]
+  },
+  {
+    "id": "mobility-and-longevity-10-minute-targeted-dynamic-warm-up",
+    "category": "Mobility & Longevity",
+    "source": "prompts/mobility-and-longevity.md",
+    "title": "10-Minute Targeted Dynamic Warm-Up",
+    "best_for": "Lifters and runners who either skip warm-ups or waste 25 minutes on random static stretching.",
+    "prompt": "Act as a strength and movement coach. Design a 10-minute dynamic warm-up specifically tailored for today's [lower-body squat/hinge / upper-body push-pull / speed running / hybrid] session. My tightest or stiffest areas are [e.g., ankles, thoracic spine, hips, shoulders]. Structure it into: (1) 2 minutes of pulse-raiser, (2) 5 minutes of active end-range mobility drills matching the session's joint demands, and (3) 3 minutes of ramp-up activation/bar-prep sets. Include exact reps and one tactile form cue per drill.",
+    "variables": [
+      "lower-body squat/hinge / upper-body push-pull / speed running / hybrid",
+      "e.g., ankles, thoracic spine, hips, shoulders"
+    ]
+  },
+  {
+    "id": "mobility-and-longevity-joint-friendly-mobility-routine",
+    "category": "Mobility & Longevity",
+    "source": "prompts/mobility-and-longevity.md",
+    "title": "Joint-Friendly Mobility Routine",
+    "best_for": "Athletes who want measurable range-of-motion gains (e.g., deeper squat, overhead reach, hamstring flexibility) rather than temporary looseness.",
+    "prompt": "Act as a mobility specialist. I want to measurably improve my [e.g., ankle dorsiflexion for squats / overhead shoulder mobility / hip internal rotation] over the next 8 weeks. I can dedicate [10-15] minutes [3-5] days per week. Build a progressive routine using loaded stretching, isometric holds (PAILs/RAILs style), and active end-range control rather than passive static stretches alone. Include a simple self-test I can film or measure on Day 1, Week 4, and Week 8 to verify real progress.",
+    "variables": [
+      "e.g., ankle dorsiflexion for squats / overhead shoulder mobility / hip internal rotation",
+      "10-15",
+      "3-5"
+    ]
+  },
+  {
+    "id": "mobility-and-longevity-injury-aware-exercise-substitution-matrix",
+    "category": "Mobility & Longevity",
+    "source": "prompts/mobility-and-longevity.md",
+    "title": "Injury-Aware Exercise Substitution Matrix",
+    "best_for": "Lifters working around a minor ache or flare-up who want to keep training safely while consulting a clinician.",
+    "prompt": "Act as a conservative, rehab-informed strength coach (not a doctor). I am currently experiencing mild discomfort in my [e.g., front of knee during deep squats / front of shoulder during flat bench] and want to keep training the rest of my body without aggravating it while I get it evaluated. My current program includes [list exercises]. Give me a traffic-light substitution table: (1) movements to pause temporarily, (2) joint-friendly swaps that preserve stimulus (e.g., tempo, range-of-motion, or angle adjustments), and (3) clear pain-threshold rules (0-10 scale during and 24 hours after) that tell me when to stop or seek professional care.",
+    "variables": [
+      "e.g., front of knee during deep squats / front of shoulder during flat bench",
+      "list exercises"
+    ]
+  },
+  {
+    "id": "mobility-and-longevity-longevity-strength-balance-program-50",
+    "category": "Mobility & Longevity",
+    "source": "prompts/mobility-and-longevity.md",
+    "title": "Longevity, Strength & Balance Program (50+)",
+    "best_for": "Adults over 50 (or anyone training for healthy aging) prioritizing bone density, grip strength, balance, and VO2 max.",
+    "prompt": "Act as a longevity and functional-strength coach. Build a balanced weekly training template for a [age]-year-old with [beginner / intermediate] experience and [available equipment]. Prioritize the four pillars of physical longevity: (1) twice-weekly progressive resistance training for bone density and muscle mass, (2) Zone 2 aerobic conditioning, (3) one short, joint-friendly higher-intensity cardio effort, and (4) single-leg balance, carry/grip work, and floor-get-up mobility. Keep total weekly time under [hours] hours and include conservative load progressions.",
+    "variables": [
+      "age",
+      "beginner / intermediate",
+      "available equipment",
+      "hours"
+    ]
+  },
+  {
+    "id": "nutrition-and-recovery-macro-calorie-target-calculator-with-adherence-guardrails",
+    "category": "Nutrition & Recovery",
+    "source": "prompts/nutrition-and-recovery.md",
+    "title": "Macro & Calorie Target Calculator with Adherence Guardrails",
+    "best_for": "Anyone who wants realistic daily calorie and protein targets plus a practical adjustment rule instead of crash dieting.",
+    "prompt": "Act as an evidence-based sports nutritionist. Calculate daily calorie and macronutrient targets for my goal: [fat loss / lean bulk / body recomposition / maintenance]. My stats: age [years], sex [male / female], height [cm or ft/in], weight [kg or lb], training schedule [days/week and type], and daily non-exercise activity [sedentary desk job / ~8,000 steps / active job]. Set protein based on lean-mass-preserving guidelines, keep the deficit or surplus sustainable, and give me a 2-week trend-weight adjustment rule so I know exactly when to change calories by 100-150 kcal. Ask if any dietary restriction is missing before finalizing.",
+    "variables": [
+      "fat loss / lean bulk / body recomposition / maintenance",
+      "years",
+      "male / female",
+      "cm or ft/in",
+      "kg or lb",
+      "days/week and type",
+      "sedentary desk job / ~8,000 steps / active job"
+    ]
+  },
+  {
+    "id": "nutrition-and-recovery-high-protein-meal-prep-on-a-budget",
+    "category": "Nutrition & Recovery",
+    "source": "prompts/nutrition-and-recovery.md",
+    "title": "High-Protein Meal Prep on a Budget",
+    "best_for": "Lifters or runners who want repeatable, affordable meals that hit their protein target without cooking 3 times a day.",
+    "prompt": "Act as a practical meal-prep nutritionist. Build a 5-day weekday meal plan hitting ~[calories] kcal and at least [protein grams] g of protein per day on a budget of [budget and currency/week]. My dietary preference is [omnivore / vegetarian / eggetarian / vegan / dairy-free], my cooking skill is [basic / intermediate], and I prefer [cuisine styles or staple ingredients, e.g., Indian home-style, Mediterranean, stir-fries]. Limit the plan to 2 batch-cooked mains, 1 fast breakfast, and 2 high-protein snacks, include a consolidated grocery list with quantities, and list calories and protein per meal.",
+    "variables": [
+      "calories",
+      "protein grams",
+      "budget and currency/week",
+      "omnivore / vegetarian / eggetarian / vegan / dairy-free",
+      "basic / intermediate",
+      "cuisine styles or staple ingredients, e.g., Indian home-style, Mediterranean, stir-fries"
+    ]
+  },
+  {
+    "id": "nutrition-and-recovery-pre-intra-and-post-workout-fueling-plan",
+    "category": "Nutrition & Recovery",
+    "source": "prompts/nutrition-and-recovery.md",
+    "title": "Pre-, Intra-, and Post-Workout Fueling Plan",
+    "best_for": "Endurance, hybrid, or early-morning lifters who run out of energy mid-session.",
+    "prompt": "Act as a sports dietitian. Build a workout fueling protocol for my [morning / midday / evening] training sessions lasting [45-120] minutes of [heavy strength / HIIT / long run / HYROX]. I wake up at [time], train at [time], and have [no stomach issues / a sensitive stomach before exercise]. Give me exact carb, protein, fluid, and sodium targets for: (1) 30-90 minutes pre-workout (with 3 quick real-food options), (2) intra-workout if the session exceeds 60 minutes, and (3) post-workout recovery within 2 hours.",
+    "variables": [
+      "morning / midday / evening",
+      "45-120",
+      "heavy strength / HIIT / long run / HYROX",
+      "time",
+      "no stomach issues / a sensitive stomach before exercise"
+    ]
+  },
+  {
+    "id": "nutrition-and-recovery-sleep-recovery-audit",
+    "category": "Nutrition & Recovery",
+    "source": "prompts/nutrition-and-recovery.md",
+    "title": "Sleep & Recovery Audit",
+    "best_for": "Hard-training athletes whose progress is stalled despite consistent workouts and nutrition.",
+    "prompt": "Act as a sleep and athletic-recovery coach. Audit my current recovery habits: average sleep duration is [hours], bedtime/wake time is [times], caffeine cutoff is [time], evening training finishes at [time], stress level is [1-10], and main issue is [trouble falling asleep / waking at 3 AM / waking unrefreshed]. Identify the top 3 highest-leverage changes ranked by impact, give me a realistic 14-day wind-down experiment with measurable tracking criteria, and separate proven behavioral fixes from low-value supplement hype.",
+    "variables": [
+      "hours",
+      "times",
+      "time",
+      "1-10",
+      "trouble falling asleep / waking at 3 AM / waking unrefreshed"
+    ]
+  },
+  {
+    "id": "nutrition-and-recovery-cut-vs-bulk-vs-recomp-decision-coach",
+    "category": "Nutrition & Recovery",
+    "source": "prompts/nutrition-and-recovery.md",
+    "title": "Cut vs. Bulk vs. Recomp Decision Coach",
+    "best_for": "Lifters stuck in limbo who don't know whether to diet down, build muscle, or maintain.",
+    "prompt": "Act as a physique and strength coach. Help me decide whether to cut, lean bulk, or recomp over the next [8-16] weeks. My details: height [height], weight [weight], rough body-fat estimate or waist-to-height impression [description], training age [months/years], current strength trend [progressing / stalled], and upcoming life events [e.g., travel, race, wedding, or \"none\"]. Give me a clear recommendation with the reasoning behind it, state what metric would flip the recommendation, and outline the first 4 weeks of execution.",
+    "variables": [
+      "8-16",
+      "height",
+      "weight",
+      "description",
+      "months/years",
+      "progressing / stalled",
+      "e.g., travel, race, wedding, or \"none\""
+    ]
+  },
+  {
+    "id": "running-and-hybrid-hyrox-race-build",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "HYROX Race Build",
+    "best_for": "An athlete with a race date who needs the block structured, not just workouts.",
+    "prompt": "Act as a hybrid-racing coach. My HYROX race is in [weeks] weeks, I train [3-6] days per week, my level is [first race / done 1-2 / chasing PB], and my recent 5 km time is [mm:ss]. Build a week-by-week plan: long run, intervals or compromised running, strength-and-stations, and a simulation day rehearsing the eight stations in race order (SkiErg 1,000 m, sled push 50 m, sled pull 50 m, burpee broad jump 80 m, rowing 1,000 m, farmers carry 200 m, sandbag lunge 100 m, wall balls 100 reps, each after a 1 km run). Start compromised running no earlier than week 3, grow simulation distance each week, and cut volume roughly in half in the final week. Flag anything that assumes equipment I may not have.",
+    "variables": [
+      "weeks",
+      "3-6",
+      "first race / done 1-2 / chasing PB",
+      "mm:ss"
+    ]
+  },
+  {
+    "id": "running-and-hybrid-no-sled-hyrox-substitutes",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "No-Sled HYROX Substitutes",
+    "best_for": "Commercial-gym athletes with no sled or SkiErg.",
+    "prompt": "I am training for HYROX in a gym with no sled and no SkiErg. Give me substitutes for sled push, sled pull and SkiErg that transfer to race day, with loads set against the prescribed load for each station in my division ([division] division — sled push, sled pull, farmers carry, sandbag lunge and wall-ball loads each differ by division, so ask me for the target load per station rather than assuming one race weight), how to progress them weekly, and how many times I should practise on a real sled before race day. Separate substitutes that transfer from ones that only feel similar.",
+    "variables": [
+      "division"
+    ]
+  },
+  {
+    "id": "running-and-hybrid-5k-10k-speed-block",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "5K / 10K Speed Block",
+    "best_for": "Runners who can already run continuously and want to drop their 5K or 10K personal best.",
+    "prompt": "Act as an endurance running coach. My goal race is a [5K / 10K] in [6-12] weeks. My current recent race or time-trial result is [distance and mm:ss], my current weekly mileage is [km or miles/week], and I can run [3-6] days per week. Build a progressive week-by-week plan with explicit easy, threshold, and interval paces derived from my current fitness, cap weekly mileage increases at ~10%, include a cutback week every 3-4 weeks, and keep at least 75-80% of weekly volume genuinely easy. Include a 10-day race-week taper.",
+    "variables": [
+      "5K / 10K",
+      "6-12",
+      "distance and mm:ss",
+      "km or miles/week",
+      "3-6"
+    ]
+  },
+  {
+    "id": "running-and-hybrid-first-half-or-full-marathon-builder",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "First Half or Full Marathon Builder",
+    "best_for": "Runners stepping up to 21.1 km or 42.2 km who want to finish strong and injury-free.",
+    "prompt": "Act as a marathon coach. I am training for my [first / next] [half marathon / marathon] on [race date]. My current weekly distance is [km or miles], my longest recent run is [distance], I can run [3-5] days per week, and I also want to keep [1-2] short strength sessions per week. Build a phase-by-phase plan (base, build, peak, taper) with weekly mileage totals, long-run progression, cutback weeks, and exact long-run fueling practice (carbs/hour and hydration) starting once runs exceed 75 minutes. Flag if my current base is too short for the target date.",
+    "variables": [
+      "first / next",
+      "half marathon / marathon",
+      "race date",
+      "km or miles",
+      "distance",
+      "3-5",
+      "1-2"
+    ]
+  },
+  {
+    "id": "running-and-hybrid-zone-2-aerobic-base-builder",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "Zone 2 Aerobic Base Builder",
+    "best_for": "Runners or hybrid athletes whose heart rate spikes too quickly on easy runs.",
+    "prompt": "Act as an aerobic-conditioning coach. I want to build an 8-week Zone 2 base. My resting heart rate is [bpm], my estimated or tested max heart rate is [bpm], my current easy pace is [min/km or min/mi] at [average HR bpm], and I can train [3-6] hours per week using [running / cycling / rowing / incline walking]. Calculate my working Zone 2 heart-rate range (and explain how to pair it with the talk test if wrist HR drifts), build a weekly schedule that mixes modalities if needed to control impact, and tell me how to measure aerobic efficiency improvements at week 4 and week 8.",
+    "variables": [
+      "bpm",
+      "min/km or min/mi",
+      "average HR bpm",
+      "3-6",
+      "running / cycling / rowing / incline walking"
+    ]
+  },
+  {
+    "id": "running-and-hybrid-race-week-taper-pacing-strategy",
+    "category": "Running & Hybrid Racing (HYROX)",
+    "source": "prompts/running-and-hybrid.md",
+    "title": "Race-Week Taper & Pacing Strategy",
+    "best_for": "Athletes 7–10 days out from race day who want a concrete execution plan rather than race-day guesswork.",
+    "prompt": "Act as a race-day strategy coach. My [5K / 10K / Half Marathon / Marathon / HYROX] is in [7-10] days. My goal time is [hh:mm:ss], the course profile is [flat / rolling / hilly / indoor], expected weather is [temperature and humidity], and my key workout benchmark was [recent benchmark]. Give me: (1) day-by-day taper workouts and carb-loading/hydration targets for the final 5 days, (2) a split-by-split pacing plan (conservative first third, steady middle, controlled push), and (3) a contingency plan if my heart rate or effort spikes early.",
+    "variables": [
+      "5K / 10K / Half Marathon / Marathon / HYROX",
+      "7-10",
+      "hh:mm:ss",
+      "flat / rolling / hilly / indoor",
+      "temperature and humidity",
+      "recent benchmark"
+    ]
+  },
+  {
+    "id": "strength-and-hypertrophy-12-week-hypertrophy-mesocycle-builder",
+    "category": "Strength & Hypertrophy",
+    "source": "prompts/strength-and-hypertrophy.md",
+    "title": "12-Week Hypertrophy Mesocycle Builder",
+    "best_for": "Intermediate lifters who want structured weekly volume, RIR targets, and built-in deloads rather than a random split.",
+    "prompt": "Act as an evidence-based hypertrophy coach. Build a 12-week muscle-building program split into two 6-week mesocycles (each ending in a deload week). My details: I train [3-6] days per week for [45-75] minutes per session, my experience level is [beginner / intermediate / advanced], my priority muscle groups are [e.g., upper back, side delts, hamstrings], and my available equipment is [commercial gym / home barbell + rack / dumbbells only]. Keep weekly hard sets per muscle group between 10 and 20, specify target rep ranges and RIR (reps in reserve) from week 1 to week 5, and define a clear double-progression rule for adding weight or reps. Flag any exercise that may overload my [any sensitive joints or past injuries, or \"none\"].",
+    "variables": [
+      "3-6",
+      "45-75",
+      "beginner / intermediate / advanced",
+      "e.g., upper back, side delts, hamstrings",
+      "commercial gym / home barbell + rack / dumbbells only",
+      "any sensitive joints or past injuries, or \"none\""
+    ]
+  },
+  {
+    "id": "strength-and-hypertrophy-strength-peaking-1rm-test-prep",
+    "category": "Strength & Hypertrophy",
+    "source": "prompts/strength-and-hypertrophy.md",
+    "title": "Strength Peaking & 1RM Test Prep",
+    "best_for": "Powerlifters or strength-focused lifters preparing to test new 1RM maxes in 6–10 weeks.",
+    "prompt": "Act as a strength and powerlifting coach. I want to peak my [squat / bench press / deadlift / overhead press] over the next [6-10] weeks. My current estimated 1RMs are [list lifts and weights in kg or lb], I train [3-5] days per week, and my main sticking points are [e.g., off the chest on bench, lockout on deadlift]. Design a week-by-week peaking block using percentage of 1RM and RPE targets, include 1-2 targeted accessory lifts per weakness, taper fatigue in the final 10 days, and provide a test-day warm-up ladder plus conservative opener, second attempt, and PR third attempt targets.",
+    "variables": [
+      "squat / bench press / deadlift / overhead press",
+      "6-10",
+      "list lifts and weights in kg or lb",
+      "3-5",
+      "e.g., off the chest on bench, lockout on deadlift"
+    ]
+  },
+  {
+    "id": "strength-and-hypertrophy-weak-point-muscle-imbalance-fixer",
+    "category": "Strength & Hypertrophy",
+    "source": "prompts/strength-and-hypertrophy.md",
+    "title": "Weak-Point & Muscle Imbalance Fixer",
+    "best_for": "Lifters noticing lagging muscle groups or left-to-right strength asymmetries.",
+    "prompt": "Act as a biomechanics-focused strength coach. I want to correct a lagging [muscle group or lift, e.g., upper chest / left-right single-leg strength] without adding more than [15-20] minutes to my current [push-pull-legs / upper-lower / full-body] routine. Audit my current weekly exercises for this area: [paste current exercises, sets, and reps]. Identify whether the bottleneck is exercise selection, range of motion, volume, or recovery, then give me a 6-week specialization adjustment that trims maintenance volume elsewhere so total fatigue stays manageable.",
+    "variables": [
+      "muscle group or lift, e.g., upper chest / left-right single-leg strength",
+      "15-20",
+      "push-pull-legs / upper-lower / full-body",
+      "paste current exercises, sets, and reps"
+    ]
+  },
+  {
+    "id": "strength-and-hypertrophy-fatigue-deload-audit",
+    "category": "Strength & Hypertrophy",
+    "source": "prompts/strength-and-hypertrophy.md",
+    "title": "Fatigue & Deload Audit",
+    "best_for": "Lifters unsure whether they need a deload week, a sleep reset, or just a program tweak.",
+    "prompt": "Act as a strength coach evaluating training fatigue. Over the last [2-4] weeks, my gym performance has looked like this: [describe stalled lifts, soreness, joint aches, motivation, and sleep hours]. My current weekly volume is [total sets/week or split] and my calorie status is [deficit / maintenance / surplus]. Tell me whether I need a full deload week, a partial volume reduction, or an exercise swap. If a deload is warranted, write the exact deload week (sets, reps, and load percentages) and explain what signals confirm I am ready to ramp back up.",
+    "variables": [
+      "2-4",
+      "describe stalled lifts, soreness, joint aches, motivation, and sleep hours",
+      "total sets/week or split",
+      "deficit / maintenance / surplus"
+    ]
+  },
+  {
+    "id": "strength-and-hypertrophy-progressive-overload-log-analyzer",
+    "category": "Strength & Hypertrophy",
+    "source": "prompts/strength-and-hypertrophy.md",
+    "title": "Progressive Overload Log Analyzer",
+    "best_for": "Lifters who track sessions in a spreadsheet or notes app and want data-driven adjustments for next week.",
+    "prompt": "Act as a strength coach reviewing my last [3-4] weeks of training logs. Here is my log: [paste exercise, weight, sets, reps, and RPE/RIR]. Analyze each main lift for progression rate, stalled reps, and signs of accumulated fatigue. Give me exact weight and rep targets for next week's sessions, flag any lift where I should hold load or drop 5-10% to rebuild clean technique, and suggest no more than two structural tweaks so the program stays consistent.",
+    "variables": [
+      "3-4",
+      "paste exercise, weight, sets, reps, and RPE/RIR"
+    ]
+  },
+  {
+    "id": "wearable-data-analysis-garmin-strava-weekly-training-load-review",
+    "category": "Wearable Data Analysis",
+    "source": "prompts/wearable-data-analysis.md",
+    "title": "Garmin / Strava Weekly Training Load Review",
+    "best_for": "Athletes who export or copy weekly workout logs from Garmin Connect or Strava and want a coach's interpretation.",
+    "prompt": "Act as an endurance and strength data analyst. Here are my last [4-6] weeks of workouts exported from [Garmin / Strava / Apple Workout]: [paste table or CSV rows with date, activity, distance/duration, average HR, pace, and RPE]. Analyze: (1) week-over-week volume spikes (>10-15%), (2) intensity distribution (easy vs. moderate \"gray zone\" vs. hard), and (3) signs of overreaching or under-recovery. Give me 3 concrete adjustments for next week's training block.",
+    "variables": [
+      "4-6",
+      "Garmin / Strava / Apple Workout",
+      "paste table or CSV rows with date, activity, distance/duration, average HR, pace, and RPE"
+    ]
+  },
+  {
+    "id": "wearable-data-analysis-hrv-whoop-oura-readiness-trend-analysis",
+    "category": "Wearable Data Analysis",
+    "source": "prompts/wearable-data-analysis.md",
+    "title": "HRV, Whoop & Oura Readiness Trend Analysis",
+    "best_for": "Wearable users tired of reacting to single-day red/green recovery scores who want to see real multi-week patterns.",
+    "prompt": "Act as a sports-science recovery analyst. Here are my last [14-30] days of wearable metrics from [Whoop / Oura / Garmin / Apple Watch]: [paste daily HRV, resting HR, sleep duration, and notes on workouts, late meals, alcohol, or travel]. Ignore single-day noise and evaluate my 7-day rolling trends. Identify which lifestyle or training triggers correlate most strongly with HRV drops or RHR spikes, and give me a simple green/yellow/red decision rule for modifying workout intensity on low-readiness days.",
+    "variables": [
+      "14-30",
+      "Whoop / Oura / Garmin / Apple Watch",
+      "paste daily HRV, resting HR, sleep duration, and notes on workouts, late meals, alcohol, or travel"
+    ]
+  },
+  {
+    "id": "wearable-data-analysis-apple-health-step-cardio-zone-audit",
+    "category": "Wearable Data Analysis",
+    "source": "prompts/wearable-data-analysis.md",
+    "title": "Apple Health Step & Cardio Zone Audit",
+    "best_for": "Everyday athletes using Apple Watch or Fitbit who want to turn passive health stats into an actionable 4-week plan.",
+    "prompt": "Act as a health and conditioning coach. Here is my 30-day summary from [Apple Health / Fitbit / Google Fit]: average daily steps [number], weekly cardio minutes [minutes], estimated VO2 max [value], resting heart rate [bpm], and average sleep [hours]. My goal over the next 8 weeks is [goal, e.g., improve VO2 max / lose 3 kg / prep for a 10K]. Identify the single biggest bottleneck in my current numbers and design a realistic 4-week habit and cardio upgrade that fits my [minutes/day] schedule.",
+    "variables": [
+      "Apple Health / Fitbit / Google Fit",
+      "number",
+      "minutes",
+      "value",
+      "bpm",
+      "hours",
+      "goal, e.g., improve VO2 max / lose 3 kg / prep for a 10K",
+      "minutes/day"
+    ]
+  },
+  {
+    "id": "wearable-data-analysis-pace-vs-heart-rate-drift-aerobic-decoupling-analyzer",
+    "category": "Wearable Data Analysis",
+    "source": "prompts/wearable-data-analysis.md",
+    "title": "Pace vs. Heart Rate Drift (Aerobic Decoupling) Analyzer",
+    "best_for": "Runners and cyclists testing whether their aerobic base can hold steady pace without heart-rate drift.",
+    "prompt": "Act as an endurance physiologist. Here are the split-by-split pace (or power) and heart-rate numbers from my recent [45-90]-minute steady aerobic session in [temperature/humidity]: [paste 1 km or 5-minute splits with pace/power and avg HR]. Compare the first half against the second half to estimate aerobic decoupling (HR drift relative to pace). Tell me whether my effort stayed truly aerobic, account for heat or elevation if noted, and recommend how to adjust my easy-run pacing or duration over the next 4 weeks.",
+    "variables": [
+      "45-90",
+      "temperature/humidity",
+      "paste 1 km or 5-minute splits with pace/power and avg HR"
+    ]
+  }
+]
